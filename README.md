@@ -1,76 +1,171 @@
-# 🎯 Number Guessing Game
+# Number Guessing Game
 
-A beginner-friendly Python console game where the player tries to guess a randomly generated number within a limited number of attempts. The game provides high/low hints after each guess and validates user input for a smooth gameplay experience.
+![Project Status](https://img.shields.io/badge/Project%20Status-Completed-brightgreen)
+![Python](https://img.shields.io/badge/Python-Backend-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-## 📖 About
+A browser-based number guessing game built with **Python, FastAPI, HTML, Tailwind CSS, and JavaScript**.
 
-This project was created to practice fundamental Python programming concepts through a simple interactive game. It focuses on problem-solving, user interaction, program flow control, and working with Python's built-in modules.
+## Project Status
 
-## ✨ Features
+> [!NOTE]
+> **Project Completed**
+>
+> The application implementation is complete. Core game functionality, frontend-backend communication, and API behavior have been manually tested.
 
-- Random number generation
-- User input handling
-- High/Low guessing hints
-- Win and lose conditions
-- Input validation
-- Simple command-line interface
+## Live Demo
 
-## 🛠️ Technologies Used
+**[Play Number Guessing Game](https://number-guessing-game-4ufa.onrender.com)**
 
-- Python 3
-- Python Standard Library (`random`)
+## Screenshot
 
-## 📚 Concepts Practiced
+![Number Guessing Game Screenshot](assets/images/number-guessing-game.png)
 
-- Variables and data types
-- Conditional statements (`if`, `elif`, `else`)
-- Loops (`while`)
-- Functions
-- Input and output operations
-- Error handling and validation
-- Using Python modules
+## Features
 
-## 🚀 How to Run
+- Random number generation between 1 and 100.
+- Five attempts per game.
+- Higher and lower hints.
+- Win and lose conditions.
+- Reveals the secret number when the player loses.
+- Independent game sessions using unique UUIDs.
+- Original CLI version preserved.
 
-1. Clone this repository.
-2. Navigate to the project directory.
-3. Run the Python file:
+## Tech Stack
 
-```bash
-python3 main.py
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| FastAPI | REST API |
+| Uvicorn | ASGI server |
+| HTML | Webpage structure |
+| Tailwind CSS | Styling |
+| JavaScript | Frontend interactions |
+
+
+## Project Structure
+
+```text
+Number-Guessing-Game/
+├── assets/
+│   └── # Project screenshots and assets
+├── backend/
+│   ├── main.py
+│   └── game.py
+├── cli/
+│   └── main.py
+├── frontend/
+│   ├── assets/
+│   │   └── favicon.png
+│   ├── css/
+│   │   └── output.css
+│   ├── src/
+│   │   └── input.css
+│   ├── js/
+│   │   └── app.js
+│   └── index.html
+├── .gitignore
+├── LICENSE
+├── package.json
+├── package-lock.json
+├── README.md
+└── requirements.txt
 ```
 
-## 🎮 How to Play
+## Getting Started
 
-1. Start the game.
-2. Enter a number when prompted.
-3. The game will tell you whether your guess is too high or too low.
-4. Continue guessing until you find the correct number or run out of attempts.
+### 1. Clone the repository
 
-## 📈 Future Improvements
+```bash
+git clone https://github.com/xDK0d3r/Number-Guessing-Game.git
+cd Number-Guessing-Game
+```
 
-- Replay functionality
-- Multiple difficulty levels
-- Score system
-- Best score tracking
-- Time-based challenges
-- Statistics dashboard
-- Save high scores to a file
+### 2. Create a virtual environment
 
-## 🎯 Learning Goal
+```bash
+python -m venv .venv
+```
 
-The purpose of this project is to strengthen core Python programming skills by building a complete, interactive application from scratch.
+### 3. Activate the virtual environment
+
+**Linux / macOS**
+
+```bash
+source .venv/bin/activate
+```
+
+**Windows**
+
+```bash
+.venv\Scripts\activate
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the application
+
+```bash
+uvicorn backend.main:app --reload
+```
+
+Open the application in your browser:
+
+- Game: http://127.0.0.1:8000/
+- API Documentation: http://127.0.0.1:8000/docs
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/game` | Create a new game |
+| POST | `/api/game/{game_id}/guess` | Submit a guess |
+
+## Architecture
+
+The application follows a simple frontend-backend architecture.
+
+- **Frontend:** Handles user interactions and displays game results.
+- **Backend:** Manages game logic, secret numbers, attempts, and game state.
+- **API:** Connects the frontend and backend through HTTP requests and JSON responses.
+- **Game State:** Stored in an in-memory Python dictionary, with UUIDs identifying individual games.
+
+## Testing
+
+The application was manually tested through:
+
+- Frontend gameplay.
+- API requests using FastAPI Swagger UI.
+- Input validation.
+- Game outcomes and attempt limits.
+- API error responses.
+
+## Current Limitations
+
+- Game state is stored in memory and resets when the backend restarts.
+- No database or persistent game history.
+- No user authentication or accounts.
+- No leaderboard or multiplayer functionality.
+
+## Original CLI Version
+
+The original command-line version is preserved in the `cli/` directory.
+
+Run it using:
+
+```bash
+python cli/main.py
+```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-## 👤 Project Information
-
-**Author:** Dhanush K (xDK0d3r)
-
-**Project Type:** Beginner Python Project
-
-**Status:** ✅ Feature Complete
-
-> [!NOTE]
-> This project is **feature-complete** for its current scope. Future enhancements may be added in later versions.
-
+**Built by [xDK0d3r](https://github.com/xDK0d3r)**
