@@ -1,0 +1,25 @@
+{
+  "name": "number-guessing-game",
+  "version": "1.0.0",
+  "description": "![Project Status](https://img.shields.io/badge/Project%20Status-Completed-brightgreen) ![Python](https://img.shields.io/badge/Python-Backend-blue) ![FastAPI](https://img.shields.io/badge/FastAPI-API-009688) ![License](https://img.shields.io/badge/License-MIT-yellow)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xDK0d3r/Number-Guessing-Game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/xDK0d3r/Number-Guessing-Game/issues"
+  },
+  "homepage": "https://github.com/xDK0d3r/Number-Guessing-Game#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
