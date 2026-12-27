@@ -159,7 +159,7 @@ The original command-line version is preserved in the `cli/` directory.
 Run it using:
 
 ```bash
-python cli/main.py
+python3 cli/main.py
 ```
 
 ## License
@@ -168,4 +168,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-**Built by [xDK0d3r](https://github.com/xDK0d3r)**
+**Built by [Dhanush K | xDK0d3r](https://github.com/xDK0d3r)**
